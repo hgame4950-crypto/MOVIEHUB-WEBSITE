@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberZone | Games Library</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            500: '#3b82f6', // Neon Blue
+                            600: '#2563eb',
+                            900: '#0f172a', // Dark Background
+                            accent: '#ec4899', // Pink Accent
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        display: ['Orbitron', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body class="bg-cyber-900 text-gray-200 antialiased selection:bg-cyber-500 selection:text-white">
+
+    <!-- Navigation (Reused) -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-cyber-900/80 border-b border-gray-800"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-2 brand-font text-2xl font-bold tracking-tighter text-white">
+                    <ion-icon name="game-controller-outline" class="text-cyber-500 animate-pulse"></ion-icon>
+                    <a href="index.html"><span>CYBER<span class="text-cyber-500">ZONE</span></span></a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">Home</a>
+                        <a href="games.html"
+                            class="text-white hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">Games</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">About</a>
+                        <a href="#join"
+                            class="bg-cyber-600 hover:bg-cyber-500 text-white px-5 py-2 rounded-full font-medium transition-all hover:shadow-[0_0_15px_rgba(59,130,246,0.5)]">Join
+                            Now</a>
+                    </div>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <ion-icon name="menu-outline" class="text-3xl"></ion-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-cyber-900 border-b border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="text-gray-300 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Home</a>
+                <a href="games.html"
+                    class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Games</a>
+                <a href="about.html"
+                    class="text-gray-300 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">About</a>
+                <a href="#join"
+                    class="text-cyber-500 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Join
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="relative pt-32 pb-12 md:pt-40 md:pb-20 bg-cyber-900 overflow-hidden">
+        <div
+            class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-20">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-cyber-900"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-4 tracking-tight">GAME LIBRARY</h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto">Explore our vast collection of titles across all genres.
+                From indie gems to AAA blockbusters.</p>
+        </div>
+    </header>
+
+    <!-- Filter Section -->
+    <div class="sticky top-20 z-40 bg-cyber-900/95 backdrop-blur-sm border-b border-gray-800 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-x-auto">
+            <div class="flex space-x-4 min-w-max md:justify-center">
+                <button
+                    class="px-6 py-2 rounded-full bg-cyber-600 text-white font-medium shadow-[0_0_10px_rgba(59,130,246,0.5)] transition-all hover:scale-105 active">All
+                    Games</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-gray-800 text-gray-400 font-medium hover:bg-gray-700 hover:text-white transition-all hover:scale-105">Action</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-gray-800 text-gray-400 font-medium hover:bg-gray-700 hover:text-white transition-all hover:scale-105">Adventure</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-gray-800 text-gray-400 font-medium hover:bg-gray-700 hover:text-white transition-all hover:scale-105">RPG</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-gray-800 text-gray-400 font-medium hover:bg-gray-700 hover:text-white transition-all hover:scale-105">Strategy</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-gray-800 text-gray-400 font-medium hover:bg-gray-700 hover:text-white transition-all hover:scale-105">Racing</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Games Grid -->
+    <section class="py-12 bg-cyber-900 min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+                <!-- Game 1 -->
+                <div
+                    class="group relative rounded-xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative aspect-w-3 aspect-h-4">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=2070&auto=format&fit=crop"
+                            alt="Game Cover" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="play"></ion-icon></button>
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="heart"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-white font-bold truncate">Cyberpunk 2077</h3>
+                            <span class="text-xs bg-cyber-600 px-2 py-0.5 rounded text-white font-bold">9.5</span>
+                        </div>
+                        <p class="text-gray-400 text-xs mb-3">Action • RPG</p>
+                        <hr class="border-gray-700 my-3">
+                        <div class="flex justify-between items-center text-sm">
+                            <div class="flex -space-x-2">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=1" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=2" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=3" alt="User">
+                            </div>
+                            <span class="text-cyber-400 font-bold">2.4k Playing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 2 -->
+                <div
+                    class="group relative rounded-xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative aspect-w-3 aspect-h-4">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=2165&auto=format&fit=crop"
+                            alt="Game Cover" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="play"></ion-icon></button>
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="heart"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-white font-bold truncate">Stellar Strategy</h3>
+                            <span class="text-xs bg-yellow-600 px-2 py-0.5 rounded text-white font-bold">8.8</span>
+                        </div>
+                        <p class="text-gray-400 text-xs mb-3">Strategy • Space</p>
+                        <hr class="border-gray-700 my-3">
+                        <div class="flex justify-between items-center text-sm">
+                            <div class="flex -space-x-2">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=4" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=5" alt="User">
+                            </div>
+                            <span class="text-cyber-400 font-bold">800 Playing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 3 -->
+                <div
+                    class="group relative rounded-xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative aspect-w-3 aspect-h-4">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop"
+                            alt="Game Cover" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="play"></ion-icon></button>
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="heart"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-white font-bold truncate">Ghost Recon</h3>
+                            <span class="text-xs bg-green-600 px-2 py-0.5 rounded text-white font-bold">9.0</span>
+                        </div>
+                        <p class="text-gray-400 text-xs mb-3">Shooter • Tactical</p>
+                        <hr class="border-gray-700 my-3">
+                        <div class="flex justify-between items-center text-sm">
+                            <div class="flex -space-x-2">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=6" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=7" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=8" alt="User">
+                            </div>
+                            <span class="text-cyber-400 font-bold">1.2k Playing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 4 -->
+                <div
+                    class="group relative rounded-xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative aspect-w-3 aspect-h-4">
+                        <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?q=80&w=2070&auto=format&fit=crop"
+                            alt="Game Cover" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="play"></ion-icon></button>
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="heart"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-white font-bold truncate">Need for Speed</h3>
+                            <span class="text-xs bg-orange-600 px-2 py-0.5 rounded text-white font-bold">8.5</span>
+                        </div>
+                        <p class="text-gray-400 text-xs mb-3">Racing • Arcade</p>
+                        <hr class="border-gray-700 my-3">
+                        <div class="flex justify-between items-center text-sm">
+                            <div class="flex -space-x-2">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=9" alt="User">
+                            </div>
+                            <span class="text-cyber-400 font-bold">500 Playing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 5 -->
+                <div
+                    class="group relative rounded-xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative aspect-w-3 aspect-h-4">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop"
+                            alt="Game Cover" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="play"></ion-icon></button>
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="heart"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-white font-bold truncate">Retro Arcade</h3>
+                            <span class="text-xs bg-purple-600 px-2 py-0.5 rounded text-white font-bold">9.2</span>
+                        </div>
+                        <p class="text-gray-400 text-xs mb-3">Arcade • Classic</p>
+                        <hr class="border-gray-700 my-3">
+                        <div class="flex justify-between items-center text-sm">
+                            <div class="flex -space-x-2">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=10" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=11" alt="User">
+                            </div>
+                            <span class="text-cyber-400 font-bold">3.1k Playing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 6 -->
+                <div
+                    class="group relative rounded-xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative aspect-w-3 aspect-h-4">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=2147&auto=format&fit=crop"
+                            alt="Game Cover" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="play"></ion-icon></button>
+                            <button
+                                class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:bg-cyber-500 hover:text-white transition-colors"><ion-icon
+                                    name="heart"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-white font-bold truncate">Fantasy World</h3>
+                            <span class="text-xs bg-blue-600 px-2 py-0.5 rounded text-white font-bold">8.9</span>
+                        </div>
+                        <p class="text-gray-400 text-xs mb-3">MMORPG • Open World</p>
+                        <hr class="border-gray-700 my-3">
+                        <div class="flex justify-between items-center text-sm">
+                            <div class="flex -space-x-2">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=12" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=13" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=14" alt="User">
+                                <img class="w-6 h-6 rounded-full border-2 border-gray-800"
+                                    src="https://i.pravatar.cc/100?img=15" alt="User">
+                            </div>
+                            <span class="text-cyber-400 font-bold">10k+ Playing</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-16 text-center">
+                <button
+                    class="px-8 py-3 rounded-full border border-gray-600 hover:border-cyber-500 text-gray-400 hover:text-white transition-all hover:bg-cyber-900/50">Load
+                    More Games</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Reused) -->
+    <footer class="bg-gray-900 border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 CyberZone. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="index.html" class="hover:text-gray-300">Home</a>
+                    <a href="games.html" class="hover:text-gray-300">Games</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

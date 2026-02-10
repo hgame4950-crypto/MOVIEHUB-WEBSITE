@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberZone | Ultimate Gaming Hub</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            500: '#3b82f6', // Neon Blue
+                            600: '#2563eb',
+                            900: '#0f172a', // Dark Background
+                            accent: '#ec4899', // Pink Accent
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        display: ['Orbitron', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body class="bg-cyber-900 text-gray-200 antialiased selection:bg-cyber-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-cyber-900/80 border-b border-gray-800" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-2 brand-font text-2xl font-bold tracking-tighter text-white">
+                    <ion-icon name="game-controller-outline" class="text-cyber-500 animate-pulse"></ion-icon>
+                    <span>CYBER<span class="text-cyber-500">ZONE</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-white hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">Home</a>
+                        <a href="games.html" class="text-gray-300 hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">Games</a>
+                        <a href="about.html" class="text-gray-300 hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">About</a>
+                        <a href="#join" class="bg-cyber-600 hover:bg-cyber-500 text-white px-5 py-2 rounded-full font-medium transition-all hover:shadow-[0_0_15px_rgba(59,130,246,0.5)]">Join Now</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <ion-icon name="menu-outline" class="text-3xl"></ion-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-cyber-900 border-b border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Home</a>
+                <a href="games.html" class="text-gray-300 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Games</a>
+                <a href="about.html" class="text-gray-300 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">About</a>
+                <a href="#join" class="text-cyber-500 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat">
+            <div class="absolute inset-0 bg-gradient-to-t from-cyber-900 via-cyber-900/80 to-transparent"></div>
+            <div class="absolute inset-0 bg-blue-900/20 mix-blend-overlay"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <div class="inline-block py-1 px-3 rounded-full bg-cyber-500/20 text-cyber-500 border border-cyber-500/30 text-xs font-bold tracking-widest mb-6 animate-float">
+                LEVEL UP YOUR EXPERIENCE
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-400 to-purple-500 mb-6 drop-shadow-[0_0_10px_rgba(59,130,246,0.5)]">
+                PLAY BEYOND <br> LIMITS
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Dive into the most immersive gaming universe. Discover top-tier titles, join tournaments, and connect with a global community.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="games.html" class="px-8 py-4 rounded-full bg-cyber-600 hover:bg-cyber-500 text-white font-bold text-lg transition-all hover:scale-105 hover:shadow-[0_0_20px_rgba(59,130,246,0.6)] flex items-center gap-2">
+                    <ion-icon name="play-circle-outline"></ion-icon> Explore Games
+                </a>
+                <a href="#trending" class="px-8 py-4 rounded-full border border-gray-600 hover:border-gray-400 text-gray-300 hover:text-white font-bold text-lg transition-all hover:bg-white/5 backdrop-blur-sm">
+                    Trending Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-cyber-900 relative" id="trending">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Trending <span class="text-cyber-500">Games</span></h2>
+                <div class="h-1 w-20 bg-cyber-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300 shadow-xl shadow-black/50">
+                    <div class="aspect-w-16 aspect-h-9 w-full h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=2070&auto=format&fit=crop" alt="Game 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="absolute top-4 right-4 bg-cyber-600 text-white text-xs font-bold px-2 py-1 rounded">NEW</div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cyber-500 transition-colors">Neon Cyberpunk 2077</h3>
+                        <p class="text-gray-400 text-sm mb-4">Experience the future in a dystopian open world. Customizable characters and intense action.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyber-500 font-bold">$59.99</span>
+                            <button class="text-white hover:text-cyber-500 transition-colors"><ion-icon name="heart-outline" class="text-2xl"></ion-icon></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300 shadow-xl shadow-black/50">
+                    <div class="aspect-w-16 aspect-h-9 w-full h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=2165&auto=format&fit=crop" alt="Game 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="absolute top-4 right-4 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded">-20%</div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cyber-500 transition-colors">Galactic Warriors</h3>
+                        <p class="text-gray-400 text-sm mb-4">Epic space battles and strategic conquest. Build your fleet and dominate the galaxy.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyber-500 font-bold">$39.99</span>
+                            <button class="text-white hover:text-cyber-500 transition-colors"><ion-icon name="heart-outline" class="text-2xl"></ion-icon></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-card hover:-translate-y-2 transition-all duration-300 shadow-xl shadow-black/50">
+                    <div class="aspect-w-16 aspect-h-9 w-full h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop" alt="Game 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cyber-500 transition-colors">Spec Ops: Recon</h3>
+                        <p class="text-gray-400 text-sm mb-4">Tactical shooter with realistic mechanics. Team up with friends for coop missions.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-cyber-500 font-bold">$49.99</span>
+                            <button class="text-white hover:text-cyber-500 transition-colors"><ion-icon name="heart-outline" class="text-2xl"></ion-icon></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="games.html" class="inline-flex items-center gap-2 text-cyber-500 font-bold hover:text-white transition-colors group">
+                    View All Games <ion-icon name="arrow-forward-outline" class="group-hover:translate-x-1 transition-transform"></ion-icon>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Divider -->
+    <section class="relative py-24 bg-fixed bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1511882150382-421056ac8d89?q=80&w=2070&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-3xl md:text-5xl font-black text-white mb-6 uppercase tracking-wider">Join the Elite Squad</h2>
+            <p class="text-gray-300 text-lg mb-8">Get exclusive access to beta tests, tournaments, and developer AMAs.</p>
+            <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                <input type="email" placeholder="Enter your email" class="flex-1 bg-white/10 border border-gray-600 text-white px-6 py-3 rounded-full focus:outline-none focus:border-cyber-500 focus:bg-white/20 placeholder-gray-400">
+                <button type="submit" class="bg-cyber-600 hover:bg-cyber-500 text-white px-8 py-3 rounded-full font-bold transition-all shadow-[0_0_15px_rgba(59,130,246,0.6)]">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 brand-font text-2xl font-bold text-white mb-4">
+                        <ion-icon name="game-controller-outline" class="text-cyber-500"></ion-icon>
+                        CYBER<span class="text-cyber-500">ZONE</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        The ultimate destination for gamers. We bring the latest news, reviews, and community events directly to your screen.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="index.html" class="hover:text-cyber-500 transition-colors">Home</a></li>
+                        <li><a href="games.html" class="hover:text-cyber-500 transition-colors">Games</a></li>
+                        <li><a href="about.html" class="hover:text-cyber-500 transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-cyber-500 transition-colors">Support</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Community</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-cyber-500 transition-colors">Discord Server</a></li>
+                        <li><a href="#" class="hover:text-cyber-500 transition-colors">Tournaments</a></li>
+                        <li><a href="#" class="hover:text-cyber-500 transition-colors">Streamers</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-cyber-600 transition-all">
+                            <ion-icon name="logo-facebook"></ion-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-cyber-600 transition-all">
+                            <ion-icon name="logo-twitter"></ion-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-cyber-600 transition-all">
+                            <ion-icon name="logo-instagram"></ion-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-cyber-600 transition-all">
+                            <ion-icon name="logo-twitch"></ion-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 CyberZone. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-gray-300">Privacy Policy</a>
+                    <a href="#" class="hover:text-gray-300">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

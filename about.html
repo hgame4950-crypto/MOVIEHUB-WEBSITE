@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberZone | About Us</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            500: '#3b82f6', // Neon Blue
+                            600: '#2563eb',
+                            900: '#0f172a', // Dark Background
+                            accent: '#ec4899', // Pink Accent
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        display: ['Orbitron', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body class="bg-cyber-900 text-gray-200 antialiased selection:bg-cyber-500 selection:text-white">
+
+    <!-- Navigation (Reused) -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-cyber-900/80 border-b border-gray-800"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-2 brand-font text-2xl font-bold tracking-tighter text-white">
+                    <ion-icon name="game-controller-outline" class="text-cyber-500 animate-pulse"></ion-icon>
+                    <a href="index.html"><span>CYBER<span class="text-cyber-500">ZONE</span></span></a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">Home</a>
+                        <a href="games.html"
+                            class="text-gray-300 hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">Games</a>
+                        <a href="about.html"
+                            class="text-white hover:text-cyber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-cyber-500 after:left-0 after:bottom-0 after:transition-all hover:after:w-full">About</a>
+                        <a href="#join"
+                            class="bg-cyber-600 hover:bg-cyber-500 text-white px-5 py-2 rounded-full font-medium transition-all hover:shadow-[0_0_15px_rgba(59,130,246,0.5)]">Join
+                            Now</a>
+                    </div>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <ion-icon name="menu-outline" class="text-3xl"></ion-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-cyber-900 border-b border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="text-gray-300 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Home</a>
+                <a href="games.html"
+                    class="text-gray-300 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Games</a>
+                <a href="about.html"
+                    class="text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">About</a>
+                <a href="#join"
+                    class="text-cyber-500 block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-800">Join
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-12 md:pt-40 md:pb-20 bg-cyber-900 overflow-hidden">
+        <div
+            class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop')] bg-cover bg-center opacity-20">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-cyber-900"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-4 tracking-tight">OUR MISSION</h1>
+            <p class="text-gray-400 text-lg max-w-3xl mx-auto">We are gamers building for gamers. Connected by passion,
+                driven by innovation, and united in the virtual world.</p>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-cyber-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6 rounded-2xl bg-gray-800/50 backdrop-blur-sm border border-gray-700">
+                    <div class="text-4xl font-bold text-cyber-500 mb-2">1M+</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wide">Active Players</div>
+                </div>
+                <div class="p-6 rounded-2xl bg-gray-800/50 backdrop-blur-sm border border-gray-700">
+                    <div class="text-4xl font-bold text-cyber-accent mb-2">500+</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wide">Games Hosted</div>
+                </div>
+                <div class="p-6 rounded-2xl bg-gray-800/50 backdrop-blur-sm border border-gray-700">
+                    <div class="text-4xl font-bold text-green-500 mb-2">24/7</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wide">Support</div>
+                </div>
+                <div class="p-6 rounded-2xl bg-gray-800/50 backdrop-blur-sm border border-gray-700">
+                    <div class="text-4xl font-bold text-yellow-500 mb-2">50+</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wide">Tournaments</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="py-20 bg-cyber-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 relative">
+                    <div class="absolute -inset-4 bg-cyber-500/30 rounded-2xl blur-lg"></div>
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop"
+                        alt="Gaming Setup" class="relative rounded-2xl shadow-2xl border border-gray-700">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Building the Future of <span
+                            class="text-cyber-500">Gaming</span></h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Started in a small garage by three friends who just wanted a better place to find indie gems,
+                        CyberZone has grown into a global phenomenon. We believe that gaming is more than just a
+                        hobby—it's a lifestyle, a community, and an art form.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Our platform is designed to give developers a voice and players a home. Whether you're into
+                        competitive eSports or relaxing sims, there's a place for you here.
+                    </p>
+                    <a href="games.html"
+                        class="inline-block px-8 py-3 rounded-full bg-cyber-600 hover:bg-cyber-500 text-white font-bold transition-all hover:shadow-[0_0_15px_rgba(59,130,246,0.6)]">
+                        Explore Our Library
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-16">Meet the <span
+                    class="text-cyber-500">Creators</span></h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+                <!-- Member 1 -->
+                <div
+                    class="bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=2070&auto=format&fit=crop"
+                        alt="Member" class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white">Alex Chen</h3>
+                        <p class="text-cyber-500 text-sm mb-4">Founder & CEO</p>
+                        <p class="text-gray-400 text-sm">Visionary leader with a passion for RPGs and retro consoles.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div
+                    class="bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961&auto=format&fit=crop"
+                        alt="Member" class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white">Sarah Jones</h3>
+                        <p class="text-cyber-500 text-sm mb-4">Lead Developer</p>
+                        <p class="text-gray-400 text-sm">Coding wizard ensuring smooth gameplay and zero lag for
+                            everyone.</p>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div
+                    class="bg-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?q=80&w=1887&auto=format&fit=crop"
+                        alt="Member" class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white">Mike Ross</h3>
+                        <p class="text-cyber-500 text-sm mb-4">Community Manager</p>
+                        <p class="text-gray-400 text-sm">The voice of the people, organizing tournaments and events.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Reused) -->
+    <footer class="bg-gray-900 border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 CyberZone. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="index.html" class="hover:text-gray-300">Home</a>
+                    <a href="games.html" class="hover:text-gray-300">Games</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
